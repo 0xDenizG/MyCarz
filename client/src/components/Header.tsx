@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X, Phone } from "lucide-react";
+import logo from "@assets/images/mycarz-logo.png";
 
 interface HeaderProps {
   onBookingClick: () => void;
@@ -19,9 +20,12 @@ export default function Header({ onBookingClick }: HeaderProps) {
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md border-b border-border">
       <div className="max-w-7xl mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
-          <div className="font-heading text-2xl font-bold text-foreground" data-testid="text-header-brand">
-            MyCarz<span className="text-primary">.ae</span>
-          </div>
+          <img 
+            src={logo} 
+            alt="MyCarz.ae" 
+            className="h-8 w-auto"
+            data-testid="img-header-logo"
+          />
 
           <nav className="hidden md:flex items-center gap-8">
             <a 

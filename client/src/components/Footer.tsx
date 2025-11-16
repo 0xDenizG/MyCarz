@@ -1,5 +1,6 @@
 import { Phone, Mail, MapPin } from "lucide-react";
 import { SiInstagram, SiFacebook, SiX } from "react-icons/si";
+import logo from "@assets/images/mycarz-logo.png";
 
 export default function Footer() {
   return (
@@ -7,9 +8,12 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-6 py-12">
         <div className="grid md:grid-cols-4 gap-8 mb-8">
           <div>
-            <h3 className="font-heading text-2xl font-bold text-foreground mb-4" data-testid="text-footer-brand">
-              MyCarz<span className="text-primary">.ae</span>
-            </h3>
+            <img 
+              src={logo} 
+              alt="MyCarz.ae" 
+              className="h-8 w-auto mb-4"
+              data-testid="img-footer-logo"
+            />
             <p className="text-sm text-muted-foreground mb-4">
               Your trusted partner for premium car service and maintenance in Dubai.
             </p>
