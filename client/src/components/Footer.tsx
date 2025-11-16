@@ -88,7 +88,7 @@ export default function Footer() {
         </div>
 
         <div className="pt-8 border-t border-border text-center text-sm text-muted-foreground">
-          <p data-testid="text-copyright">&copy; 2024 MyCarz.ae. All rights reserved.</p>
+          <p data-testid="text-copyright">&copy; 2025 My-Carz.com | All rights reserved.</p>
         </div>
       </div>
     </footer>
