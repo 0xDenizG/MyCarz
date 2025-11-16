@@ -47,11 +47,11 @@ export default function EmergencySection() {
                 <div className="p-6 bg-primary/10 rounded-md text-center">
                   <p className="text-sm text-muted-foreground mb-2">Call us now</p>
                   <a 
-                    href="tel:+971501234567" 
+                    href="tel:+971507276413" 
                     className="text-4xl font-heading font-bold text-primary block hover-elevate rounded-md p-2"
                     data-testid="link-emergency-phone"
                   >
-                    +971 50 123 4567
+                    +971 50 727 6413
                   </a>
                 </div>
 
@@ -59,7 +59,7 @@ export default function EmergencySection() {
                   <Button 
                     size="lg" 
                     className="w-full"
-                    onClick={() => window.location.href = 'tel:+971501234567'}
+                    onClick={() => window.location.href = 'tel:+971507276413'}
                     data-testid="button-call-now"
                   >
                     <Phone className="w-5 h-5 mr-2" />
@@ -70,7 +70,7 @@ export default function EmergencySection() {
                     size="lg" 
                     variant="outline"
                     className="w-full"
-                    onClick={() => window.open('https://wa.me/971501234567', '_blank')}
+                    onClick={() => window.open('https://wa.me/971507276413', '_blank')}
                     data-testid="button-whatsapp"
                   >
                     <MessageCircle className="w-5 h-5 mr-2" />
@@ -129,7 +129,7 @@ export default function EmergencySection() {
                   <Input 
                     id="emergency-phone" 
                     type="tel" 
-                    placeholder="+971 50 123 4567"
+                    placeholder="+971 50 727 6413"
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     data-testid="input-emergency-phone"

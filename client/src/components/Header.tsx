@@ -53,12 +53,12 @@ export default function Header({ onBookingClick }: HeaderProps) {
               Emergency
             </a>
             <a 
-              href="tel:+971501234567"
+              href="tel:+971507276413"
               className="flex items-center gap-2 text-sm text-gray-300 hover-elevate rounded px-2 py-1"
               data-testid="link-nav-phone"
             >
               <Phone className="w-4 h-4" />
-              +971 50 123 4567
+              +971 50 727 6413
             </a>
             <Button 
               onClick={onBookingClick}
@@ -104,12 +104,12 @@ export default function Header({ onBookingClick }: HeaderProps) {
               Emergency
             </a>
             <a 
-              href="tel:+971501234567"
+              href="tel:+971507276413"
               className="block text-sm text-gray-300 hover-elevate rounded px-2 py-2"
               data-testid="link-mobile-phone"
             >
               <Phone className="w-4 h-4 inline mr-2" />
-              +971 50 123 4567
+              +971 50 727 6413
             </a>
             <Button 
               className="w-full"

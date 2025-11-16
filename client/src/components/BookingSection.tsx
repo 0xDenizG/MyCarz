@@ -167,7 +167,7 @@ export default function BookingSection() {
                 <Input 
                   id="phone" 
                   type="tel" 
-                  placeholder="+971 50 123 4567" 
+                  placeholder="+971 50 727 6413" 
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   data-testid="input-phone"
