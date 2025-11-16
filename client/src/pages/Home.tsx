@@ -2,6 +2,7 @@ import { useRef } from "react";
 import Header from "@/components/Header";
 import HeroSection from "@/components/HeroSection";
 import ServicesSection from "@/components/ServicesSection";
+import BrandsSection from "@/components/BrandsSection";
 import BookingSection from "@/components/BookingSection";
 import EmergencySection from "@/components/EmergencySection";
 import TestimonialsSection from "@/components/TestimonialsSection";
@@ -30,6 +31,8 @@ export default function Home() {
         />
         
         <ServicesSection />
+        
+        <BrandsSection />
         
         <div ref={bookingRef}>
           <BookingSection />
