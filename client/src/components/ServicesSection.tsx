@@ -1,44 +1,51 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { Wrench, Droplet, Disc, Wind, Gauge, Battery, Sparkles, Search } from "lucide-react";
+import engineRepairIcon from "@assets/service-icons/engine-repair.png";
+import oilChangeIcon from "@assets/service-icons/oil-change.png";
+import brakeServiceIcon from "@assets/service-icons/brake-service.png";
+import acMaintenanceIcon from "@assets/service-icons/ac-maintenance.png";
+import tireServiceIcon from "@assets/service-icons/tire-service.png";
+import batteryReplacementIcon from "@assets/service-icons/battery-replacement.png";
+import diagnosticScanningIcon from "@assets/service-icons/diagnostic-scanning.png";
+import detailingIcon from "@assets/service-icons/detailing.png";
 
 const services = [
   {
-    icon: Wrench,
+    icon: engineRepairIcon,
     title: "Engine Repair",
     description: "Expert diagnostics and repair for all engine types with state-of-the-art equipment."
   },
   {
-    icon: Droplet,
+    icon: oilChangeIcon,
     title: "Oil Change",
     description: "Premium oil change service using high-quality lubricants for optimal performance."
   },
   {
-    icon: Disc,
+    icon: brakeServiceIcon,
     title: "Brake Service",
     description: "Complete brake inspection, repair, and replacement for your safety."
   },
   {
-    icon: Wind,
+    icon: acMaintenanceIcon,
     title: "AC Maintenance",
     description: "Keep cool in Dubai's heat with our AC repair and recharge services."
   },
   {
-    icon: Gauge,
+    icon: tireServiceIcon,
     title: "Tire Service",
     description: "Tire rotation, balancing, alignment, and replacement services."
   },
   {
-    icon: Battery,
+    icon: batteryReplacementIcon,
     title: "Battery Replacement",
     description: "Quick battery testing and replacement with premium brands."
   },
   {
-    icon: Search,
+    icon: diagnosticScanningIcon,
     title: "Diagnostic Scanning",
     description: "Advanced computerized diagnostics to identify any issues accurately."
   },
   {
-    icon: Sparkles,
+    icon: detailingIcon,
     title: "Detailing",
     description: "Professional car detailing to keep your vehicle looking pristine."
   }
@@ -59,7 +66,6 @@ export default function ServicesSection() {
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {services.map((service, index) => {
-            const Icon = service.icon;
             return (
               <Card 
                 key={index} 
@@ -67,8 +73,13 @@ export default function ServicesSection() {
                 data-testid={`card-service-${index}`}
               >
                 <CardContent className="p-6 text-center">
-                  <div className="w-14 h-14 mx-auto mb-4 rounded-md bg-primary/10 flex items-center justify-center">
-                    <Icon className="w-7 h-7 text-primary" />
+                  <div className="w-14 h-14 mx-auto mb-4 rounded-md bg-primary/10 flex items-center justify-center p-2">
+                    <img 
+                      src={service.icon} 
+                      alt={service.title}
+                      className="w-full h-full object-contain"
+                      data-testid={`img-service-icon-${index}`}
+                    />
                   </div>
                   <h3 className="font-heading text-lg font-semibold mb-2 text-foreground" data-testid={`text-service-title-${index}`}>
                     {service.title}
