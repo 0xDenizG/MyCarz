@@ -17,7 +17,7 @@ export default function Header({ onBookingClick }: HeaderProps) {
   };
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-[#1C1C1E]">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-[#1C1C1E] ">
       <div className="max-w-8xl mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           <img 
