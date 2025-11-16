@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X, Phone } from "lucide-react";
-import logo from "@assets/images/mycarz-logo.png";
+import logo from "@assets/images/mycarz-logo-light.png";
 
 interface HeaderProps {
   onBookingClick: () => void;

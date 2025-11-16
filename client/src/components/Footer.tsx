@@ -1,6 +1,6 @@
 import { Phone, Mail, MapPin } from "lucide-react";
 import { SiInstagram, SiFacebook, SiX } from "react-icons/si";
-import logo from "@assets/images/mycarz-logo.png";
+import logo from "@assets/images/mycarz-logo-dark.png";
 
 export default function Footer() {
   return (
