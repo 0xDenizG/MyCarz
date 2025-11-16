@@ -30,9 +30,9 @@ export default function Home() {
           onEmergencyClick={scrollToEmergency}
         />
         
-        <ServicesSection />
-        
         <BrandsSection />
+        
+        <ServicesSection />
         
         <div ref={bookingRef}>
           <BookingSection />
