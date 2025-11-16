@@ -1,6 +1,9 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Star } from "lucide-react";
+import authorizedServiceIcon from "@assets/trust-icons/authorized-service.png";
+import certifiedTechniciansIcon from "@assets/trust-icons/certified-technicians.png";
+import serviceWarrantyIcon from "@assets/trust-icons/service-warranty.png";
 
 const testimonials = [
   {
@@ -75,20 +78,35 @@ export default function TestimonialsSection() {
 
         <div className="mt-12 flex justify-center gap-8 flex-wrap">
           <div className="text-center" data-testid="certification-uae">
-            <div className="w-20 h-20 mx-auto mb-3 rounded-md bg-muted flex items-center justify-center">
-              <span className="text-2xl font-heading font-bold text-primary">UAE</span>
+            <div className="w-20 h-20 mx-auto mb-3 rounded-md bg-muted flex items-center justify-center p-3">
+              <img 
+                src={authorizedServiceIcon} 
+                alt="Authorized Service"
+                className="w-full h-full object-contain"
+                data-testid="img-authorized-service"
+              />
             </div>
             <p className="text-sm text-muted-foreground">Authorized Service</p>
           </div>
           <div className="text-center" data-testid="certification-certified">
-            <div className="w-20 h-20 mx-auto mb-3 rounded-md bg-muted flex items-center justify-center">
-              <span className="text-2xl font-heading font-bold text-primary">✓</span>
+            <div className="w-20 h-20 mx-auto mb-3 rounded-md bg-muted flex items-center justify-center p-3">
+              <img 
+                src={certifiedTechniciansIcon} 
+                alt="Certified Technicians"
+                className="w-full h-full object-contain"
+                data-testid="img-certified-technicians"
+              />
             </div>
             <p className="text-sm text-muted-foreground">Certified Technicians</p>
           </div>
           <div className="text-center" data-testid="certification-warranty">
-            <div className="w-20 h-20 mx-auto mb-3 rounded-md bg-muted flex items-center justify-center">
-              <span className="text-2xl font-heading font-bold text-primary">1Y</span>
+            <div className="w-20 h-20 mx-auto mb-3 rounded-md bg-muted flex items-center justify-center p-3">
+              <img 
+                src={serviceWarrantyIcon} 
+                alt="Service Warranty"
+                className="w-full h-full object-contain"
+                data-testid="img-service-warranty"
+              />
             </div>
             <p className="text-sm text-muted-foreground">Service Warranty</p>
           </div>
