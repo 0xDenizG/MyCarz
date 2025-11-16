@@ -6,7 +6,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Phone, MessageCircle } from "lucide-react";
-import emergencyImage from "@assets/generated_images/Emergency_roadside_assistance_Dubai_77c2779e.png";
+import patternBg from "@assets/images/pattern-bg.jpg";
 
 export default function EmergencySection() {
   const [name, setName] = useState("");
@@ -23,7 +23,7 @@ export default function EmergencySection() {
     <section className="py-20 relative overflow-hidden" id="emergency">
       <div 
         className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: `url(${emergencyImage})` }}
+        style={{ backgroundImage: `url(${patternBg})` }}
       />
       <div className="absolute inset-0 bg-gradient-to-r from-black/40 to-black/20" />
       
