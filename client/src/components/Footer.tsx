@@ -69,8 +69,8 @@ export default function Footer() {
             <ul className="space-y-3 text-sm text-muted-foreground">
               <li className="flex items-start gap-2">
                 <Phone className="w-4 h-4 mt-0.5 text-primary" />
-                <a href="tel:+971507276413" className="hover-elevate rounded px-1 inline-block" data-testid="link-phone-footer">
-                  +971 50 727 6413
+                <a href="tel:+971501234567" className="hover-elevate rounded px-1 inline-block" data-testid="link-phone-footer">
+                  +971 50 123 4567
                 </a>
               </li>
               <li className="flex items-start gap-2">
@@ -81,7 +81,7 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 mt-0.5 text-primary" />
-                <span>Dubai Marina, Dubai, UAE</span>
+                <span>First Al Khail St. Al Quoz, Dubai, UAE</span>
               </li>
             </ul>
           </div>

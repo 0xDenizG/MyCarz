@@ -30,7 +30,7 @@ export default function Header({ onBookingClick }: HeaderProps) {
           <nav className="hidden md:flex items-center gap-8">
             <a 
               href="#services" 
-              className="text-sm text-gray-300 hover-elevate rounded px-2 py-1"
+              className="text-sm text-gray-400 hover-elevate rounded px-2 py-1"
               onClick={(e) => { e.preventDefault(); scrollToSection('services'); }}
               data-testid="link-nav-services"
             >
@@ -38,7 +38,7 @@ export default function Header({ onBookingClick }: HeaderProps) {
             </a>
             <a 
               href="#booking" 
-              className="text-sm text-gray-300 hover-elevate rounded px-2 py-1"
+              className="text-sm text-gray-400 hover-elevate rounded px-2 py-1"
               onClick={(e) => { e.preventDefault(); scrollToSection('booking'); }}
               data-testid="link-nav-booking"
             >
@@ -46,7 +46,7 @@ export default function Header({ onBookingClick }: HeaderProps) {
             </a>
             <a 
               href="#emergency" 
-              className="text-sm text-gray-300 hover-elevate rounded px-2 py-1"
+              className="text-sm text-gray-400 hover-elevate rounded px-2 py-1"
               onClick={(e) => { e.preventDefault(); scrollToSection('emergency'); }}
               data-testid="link-nav-emergency"
             >
@@ -54,7 +54,7 @@ export default function Header({ onBookingClick }: HeaderProps) {
             </a>
             <a 
               href="tel:+971507276413"
-              className="flex items-center gap-2 text-sm text-gray-300 hover-elevate rounded px-2 py-1"
+              className="flex items-center gap-2 text-sm text-gray-400 hover-elevate rounded px-2 py-1"
               data-testid="link-nav-phone"
             >
               <Phone className="w-4 h-4" />
@@ -69,7 +69,7 @@ export default function Header({ onBookingClick }: HeaderProps) {
           </nav>
 
           <button
-            className="md:hidden p-2 hover-elevate rounded-md text-gray-300"
+            className="md:hidden p-2 hover-elevate rounded-md text-gray-400"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             data-testid="button-mobile-menu"
           >
@@ -81,7 +81,7 @@ export default function Header({ onBookingClick }: HeaderProps) {
           <nav className="md:hidden mt-4 pt-4 border-t border-white/20 space-y-3">
             <a 
               href="#services" 
-              className="block text-sm text-gray-300 hover-elevate rounded px-2 py-2"
+              className="block text-sm text-gray-400 hover-elevate rounded px-2 py-2"
               onClick={(e) => { e.preventDefault(); scrollToSection('services'); }}
               data-testid="link-mobile-services"
             >
@@ -89,7 +89,7 @@ export default function Header({ onBookingClick }: HeaderProps) {
             </a>
             <a 
               href="#booking" 
-              className="block text-sm text-gray-300 hover-elevate rounded px-2 py-2"
+              className="block text-sm text-gray-400 hover-elevate rounded px-2 py-2"
               onClick={(e) => { e.preventDefault(); scrollToSection('booking'); }}
               data-testid="link-mobile-booking"
             >
@@ -97,7 +97,7 @@ export default function Header({ onBookingClick }: HeaderProps) {
             </a>
             <a 
               href="#emergency" 
-              className="block text-sm text-gray-300 hover-elevate rounded px-2 py-2"
+              className="block text-sm text-gray-400 hover-elevate rounded px-2 py-2"
               onClick={(e) => { e.preventDefault(); scrollToSection('emergency'); }}
               data-testid="link-mobile-emergency"
             >
@@ -105,7 +105,7 @@ export default function Header({ onBookingClick }: HeaderProps) {
             </a>
             <a 
               href="tel:+971507276413"
-              className="block text-sm text-gray-300 hover-elevate rounded px-2 py-2"
+              className="block text-sm text-gray-400 hover-elevate rounded px-2 py-2"
               data-testid="link-mobile-phone"
             >
               <Phone className="w-4 h-4 inline mr-2" />

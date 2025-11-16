@@ -25,7 +25,7 @@ export default function EmergencySection() {
         className="absolute inset-0 bg-cover bg-center"
         style={{ backgroundImage: `url(${emergencyImage})` }}
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-black/80 to-black/60" />
+      <div className="absolute inset-0 bg-gradient-to-r from-black/40 to-black/20" />
       
       <div className="relative z-10 max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
