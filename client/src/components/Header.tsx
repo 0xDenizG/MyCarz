@@ -23,7 +23,7 @@ export default function Header({ onBookingClick }: HeaderProps) {
           <img 
             src={logo} 
             alt="MyCarz.ae" 
-            className="h-8 w-auto"
+            className="h-10 w-auto"
             data-testid="img-header-logo"
           />
 

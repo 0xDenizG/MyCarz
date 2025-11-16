@@ -11,7 +11,7 @@ export default function Footer() {
             <img 
               src={logo} 
               alt="MyCarz.ae" 
-              className="h-8 w-auto mb-4"
+              className="h-10 w-auto mb-4"
               data-testid="img-footer-logo"
             />
             <p className="text-sm text-muted-foreground mb-4">
