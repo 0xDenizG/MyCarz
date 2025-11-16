@@ -6,7 +6,6 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Phone, MessageCircle } from "lucide-react";
-import patternBg from "@assets/images/pattern-bg.jpg";
 
 export default function EmergencySection() {
   const [name, setName] = useState("");
@@ -20,25 +19,19 @@ export default function EmergencySection() {
   };
 
   return (
-    <section className="py-20 relative overflow-hidden" id="emergency">
-      <div 
-        className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: `url(${patternBg})` }}
-      />
-      <div className="absolute inset-0 bg-gradient-to-r from-black/40 to-black/20" />
-      
-      <div className="relative z-10 max-w-7xl mx-auto px-6">
+    <section className="py-20 bg-white" id="emergency">
+      <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="font-heading text-4xl md:text-5xl font-semibold text-white mb-4" data-testid="text-emergency-title">
+          <h2 className="font-heading text-4xl md:text-5xl font-semibold text-foreground mb-4" data-testid="text-emergency-title">
             24/7 Emergency Assistance
           </h2>
-          <p className="text-lg text-white/90 max-w-2xl mx-auto" data-testid="text-emergency-subtitle">
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto" data-testid="text-emergency-subtitle">
             Stranded on the road? We're here to help anytime, anywhere in Dubai
           </p>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
-          <Card className="backdrop-blur-sm bg-background/95" data-testid="card-emergency-contact">
+          <Card data-testid="card-emergency-contact">
             <CardHeader>
               <CardTitle className="font-heading text-2xl">Emergency Contact</CardTitle>
             </CardHeader>
@@ -107,7 +100,7 @@ export default function EmergencySection() {
             </CardContent>
           </Card>
 
-          <Card className="backdrop-blur-sm bg-background/95" data-testid="card-emergency-form">
+          <Card data-testid="card-emergency-form">
             <CardHeader>
               <CardTitle className="font-heading text-2xl">Quick Emergency Form</CardTitle>
             </CardHeader>
