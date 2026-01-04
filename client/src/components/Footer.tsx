@@ -53,7 +53,7 @@ export default function Footer() {
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li><a href="#services" className="hover-elevate rounded px-1 inline-block" data-testid="link-services">Services</a></li>
               <li><a href="#booking" className="hover-elevate rounded px-1 inline-block" data-testid="link-booking">Book Appointment</a></li>
-              <li><a href="#emergency" className="hover-elevate rounded px-1 inline-block" data-testid="link-emergency-footer">Emergency Support</a></li>
+              <li><a href="#emergency" className="hover-elevate rounded px-1 inline-block" data-testid="link-emergency-footer">Recovery Service</a></li>
               <li><a href="#about" className="hover-elevate rounded px-1 inline-block" data-testid="link-about">About Us</a></li>
             </ul>
           </div>
@@ -76,13 +76,13 @@ export default function Footer() {
               <li className="flex items-start gap-2">
                 <Phone className="w-4 h-4 mt-0.5 text-primary" />
                 <a href="tel:+971501234567" className="hover-elevate rounded px-1 inline-block" data-testid="link-phone-footer">
-                  +971 50 123 4567
+                  +971 50 727 6413
                 </a>
               </li>
               <li className="flex items-start gap-2">
                 <Mail className="w-4 h-4 mt-0.5 text-primary" />
                 <a href="mailto:info@mycarz.ae" className="hover-elevate rounded px-1 inline-block" data-testid="link-email-footer">
-                  info@mycarz.ae
+                  hello@my-carz.com
                 </a>
               </li>
               <li className="flex items-start gap-2">
@@ -94,7 +94,7 @@ export default function Footer() {
         </div>
 
         <div className="pt-8 border-t border-border text-center text-sm text-muted-foreground">
-          <p data-testid="text-copyright">&copy; 2025 My-Carz.com | All rights reserved.</p>
+          <p data-testid="text-copyright">&copy; 2026 My-Carz.com | All rights reserved.</p>
         </div>
       </div>
     </footer>
