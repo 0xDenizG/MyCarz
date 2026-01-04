@@ -1,5 +1,5 @@
 import { Phone, Mail, MapPin } from "lucide-react";
-import { SiInstagram, SiFacebook, SiX } from "react-icons/si";
+import { SiInstagram, SiFacebook, SiGooglemaps } from "react-icons/si";
 import logo from "@assets/images/mycarz-logo-dark.png";
 
 export default function Footer() {
@@ -19,25 +19,31 @@ export default function Footer() {
             </p>
             <div className="flex gap-4">
               <a 
-                href="#" 
+                href="https://www.instagram.com/mycarzcom/" 
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-9 h-9 rounded-md bg-muted flex items-center justify-center hover-elevate active-elevate-2"
                 data-testid="link-instagram"
               >
                 <SiInstagram className="w-4 h-4" />
               </a>
               <a 
-                href="#" 
+                href="https://www.facebook.com/share/1Aa7PeDWuz/" 
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-9 h-9 rounded-md bg-muted flex items-center justify-center hover-elevate active-elevate-2"
                 data-testid="link-facebook"
               >
                 <SiFacebook className="w-4 h-4" />
               </a>
               <a 
-                href="#" 
+                href="https://maps.app.goo.gl/5G7mt6Mngpu2aMhMA" 
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-9 h-9 rounded-md bg-muted flex items-center justify-center hover-elevate active-elevate-2"
-                data-testid="link-x"
+                data-testid="link-google-maps"
               >
-                <SiX className="w-4 h-4" />
+                <SiGooglemaps className="w-4 h-4" />
               </a>
             </div>
           </div>
