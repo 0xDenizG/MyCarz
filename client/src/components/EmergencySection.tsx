@@ -23,7 +23,7 @@ export default function EmergencySection() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="font-heading text-4xl md:text-5xl font-semibold text-foreground mb-4" data-testid="text-emergency-title">
-            24/7 Emergency Assistance
+            24/7 Recovery Service
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto" data-testid="text-emergency-subtitle">
             Stranded on the road? We're here to help anytime, anywhere in Dubai
@@ -166,7 +166,7 @@ export default function EmergencySection() {
                   size="lg"
                   data-testid="button-submit-emergency"
                 >
-                  Request Emergency Assistance
+                  Request Recovery Service
                 </Button>
               </form>
             </CardContent>

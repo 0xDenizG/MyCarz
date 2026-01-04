@@ -46,7 +46,7 @@ export default function HeroSection({ onBookService, onEmergencyClick }: HeroSec
             data-testid="button-emergency"
           >
             <Phone className="w-5 h-5 mr-2" />
-            Emergency Assistance
+            Recovery Service
           </Button>
         </div>
         
