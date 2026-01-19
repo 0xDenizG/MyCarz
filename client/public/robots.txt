@@ -1,0 +1,15 @@
+# robots.txt for MyCarz.ae
+# https://mycarz.ae
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://mycarz.ae/sitemap.xml
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1
+
+# Block common bot traps and unnecessary paths
+Disallow: /api/
+Disallow: /*.json$
