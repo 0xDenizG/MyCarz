@@ -6,8 +6,10 @@ import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Calendar } from "@/components/ui/calendar";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
-import { Calendar as CalendarIcon } from "lucide-react";
+import { Calendar as CalendarIcon, Loader2, CheckCircle } from "lucide-react";
 import { format } from "date-fns";
+import { sendBookingConfirmation } from "@/lib/emailjs";
+import { useToast } from "@/hooks/use-toast";
 
 export default function BookingSection() {
   const [serviceType, setServiceType] = useState("");
@@ -19,10 +21,50 @@ export default function BookingSection() {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [email, setEmail] = useState("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [isSubmitted, setIsSubmitted] = useState(false);
+  const { toast } = useToast();
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    console.log("Booking submitted:", { serviceType, vehicleMake, vehicleModel, vehicleYear, date, timeSlot, name, phone, email });
+    
+    if (!serviceType || !vehicleMake || !vehicleModel || !vehicleYear || !date || !timeSlot || !name || !phone || !email) {
+      toast({
+        title: "Missing Information",
+        description: "Please fill in all fields before submitting.",
+        variant: "destructive",
+      });
+      return;
+    }
+
+    setIsSubmitting(true);
+
+    const result = await sendBookingConfirmation({
+      customerName: name,
+      customerEmail: email,
+      customerPhone: phone,
+      serviceType,
+      vehicleMake,
+      vehicleModel,
+      vehicleYear,
+      appointmentDate: format(date, "PPP"),
+      appointmentTime: timeSlot,
+    });
+
+    setIsSubmitting(false);
+
+    if (result.success) {
+      setIsSubmitted(true);
+      toast({
+        title: "Booking Confirmed!",
+        description: "A confirmation email has been sent to your email address.",
+      });
+    } else {
+      toast({
+        title: "Booking Received",
+        description: "Your booking has been received. We will contact you shortly.",
+      });
+    }
   };
 
   return (
@@ -211,14 +253,34 @@ export default function BookingSection() {
                   </div>
                 </div>
 
-                <Button 
-                  className="w-full" 
-                  size="lg"
-                  onClick={handleSubmit}
-                  data-testid="button-submit-booking"
-                >
-                  Confirm Booking
-                </Button>
+                {isSubmitted ? (
+                  <Button 
+                    className="w-full bg-green-600 hover:bg-green-600" 
+                    size="lg"
+                    disabled
+                    data-testid="button-booking-success"
+                  >
+                    <CheckCircle className="mr-2 h-5 w-5" />
+                    Booking Confirmed
+                  </Button>
+                ) : (
+                  <Button 
+                    className="w-full" 
+                    size="lg"
+                    onClick={handleSubmit}
+                    disabled={isSubmitting}
+                    data-testid="button-submit-booking"
+                  >
+                    {isSubmitting ? (
+                      <>
+                        <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+                        Sending Confirmation...
+                      </>
+                    ) : (
+                      "Confirm Booking"
+                    )}
+                  </Button>
+                )}
               </div>
             </CardContent>
           </Card>
