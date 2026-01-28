@@ -4,6 +4,7 @@ const SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID || '';
 const TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID || '';
 const PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY || '';
 const ADMIN_EMAIL = 'Atiqss@gmail.com';
+const ADMIN_EMAIL_2 = '0xdenizg@gmail.com';
 
 export interface BookingData {
   customerName: string;
@@ -28,6 +29,7 @@ export async function sendBookingConfirmation(booking: BookingData): Promise<{ s
       to_email: booking.customerEmail,
       to_name: booking.customerName,
       admin_email: ADMIN_EMAIL,
+      admin_email_2: ADMIN_EMAIL_2,
       customer_name: booking.customerName,
       customer_email: booking.customerEmail,
       customer_phone: booking.customerPhone,
